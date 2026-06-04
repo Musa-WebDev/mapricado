@@ -4,10 +4,11 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "npm run build && vite preview --host 127.0.0.1 --port 5174 --strictPort",
-    "dev:fresh": "npm run build && vite preview --host 127.0.0.1 --port 5174 --strictPort",
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "dev:fresh": "vite --host 127.0.0.1 --port 5174 --strictPort",
     "build": "vite build",
-    "preview": "vite preview"
+    "build:local": "vite build --mode preview-local",
+    "preview": "npm run build:local && vite preview --host 127.0.0.1 --port 5173 --strictPort"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^5.0.0",

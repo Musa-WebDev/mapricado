@@ -345,9 +345,16 @@ function Header() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between gap-4 text-slate-900 sm:px-8">
         <a
           href="#home"
-          className="text-lg font-black uppercase tracking-[0.18em] text-slate-900"
+          className="flex items-center gap-3 text-lg font-black uppercase tracking-[0.18em] text-slate-900"
         >
-          Sound<span className="text-blue-700">MaPricado</span>
+          <img
+            src={images.logo}
+            alt="Sound MaPricado logo"
+            className="h-12 w-12 shrink-0 object-contain"
+          />
+          <span>
+            Sound<span className="text-blue-700">MaPricado</span>
+          </span>
         </a>
         <div className="hidden items-center gap-7 text-xs font-semibold uppercase tracking-[0.28em] text-slate-700 md:flex">
           <a href="#about" className="transition hover:text-blue-700">
